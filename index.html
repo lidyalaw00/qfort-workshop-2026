@@ -10,7 +10,7 @@ nav a{padding:8px 12px;border-radius:5px;transition:background .15s}nav a[aria-c
 <header><div class="wrap"><div class="eyebrow">QFort · 22 December 2026</div><h1>One-day Workshop on Quantum Information &amp; Foundations</h1><div class="header-intro"><p>The QFort One-day Workshop on Quantum Information &amp; Foundations brings together researchers and students to share recent developments in quantum information science and the foundations of quantum theory.</p><p>The workshop provides an opportunity to exchange ideas, discuss ongoing research, and foster new collaborations. Researchers and students interested in these topics are welcome to attend.</p><div class="facts"><div class="fact"><div class="label">Date</div>Tuesday, 22 December 2026</div><div class="fact"><div class="label">Time</div>09:00–17:45</div><div class="fact"><div class="label">Venue</div>To be announced</div></div></div><a class="button" href="#registration">Register Now</a></div></header>
 <nav aria-label="Workshop navigation"><div class="wrap"><a href="#registration">Registration</a><a href="#program">Program</a><a href="#speakers">Speakers</a><a href="#participants">Registered Participants</a><a href="#venue">Venue &amp; travel</a><a href="#contact">Contact</a></div></nav>
 <main class="wrap">
-<section id="registration"><h2>Registration</h2><iframe title="Workshop registration" data-src="https://script.google.com/macros/s/AKfycbymXiLrjk-9QrT8iY6KkJn-L0xqF54UotePeWdcoV2hHascEc0gfzAwBDQO0TpgkxgO/exec?view=registration" style="width:100%;height:850px;border:0" loading="lazy"></iframe><p><a href="https://script.google.com/macros/s/AKfycbymXiLrjk-9QrT8iY6KkJn-L0xqF54UotePeWdcoV2hHascEc0gfzAwBDQO0TpgkxgO/exec?view=registration" target="_blank" rel="noopener">Open registration in a new window</a></p></section>
+<section id="registration"><iframe title="Workshop registration" data-src="https://script.google.com/macros/s/AKfycbymXiLrjk-9QrT8iY6KkJn-L0xqF54UotePeWdcoV2hHascEc0gfzAwBDQO0TpgkxgO/exec?view=registration" style="width:100%;height:850px;border:0" loading="lazy"></iframe><p><a href="https://script.google.com/macros/s/AKfycbymXiLrjk-9QrT8iY6KkJn-L0xqF54UotePeWdcoV2hHascEc0gfzAwBDQO0TpgkxgO/exec?view=registration" target="_blank" rel="noopener">Open registration in a new window</a></p></section>
 <section id="program"><h2>Scientific program</h2><p class="muted">Tuesday, 22 December · Taiwan time (UTC+8)</p><div class="tablewrap"><table aria-label="Scientific program"><thead><tr><th>Time</th><th>Speaker / Event</th><th>Talk title</th></tr></thead><tbody id="schedule">
 <tr class="break"><td>08:30–09:00</td><td colspan="2">Registration / Check-in</td></tr>
 <tr class="break"><td>09:00–09:10</td><td colspan="2">Opening remarks</td></tr>
@@ -58,9 +58,11 @@ nav a{padding:8px 12px;border-radius:5px;transition:background .15s}nav a[aria-c
  function read(gid,range){return new Promise((resolve,reject)=>{
  const cb='qfortData_'+Math.random().toString(36).slice(2),script=document.createElement('script');let timer;
  function cleanup(){clearTimeout(timer);script.remove();delete window[cb];}
- window[cb]=d=>{cleanup();try{if(d.status==='error'||!d.table)throw Error('Sheet unavailable');const rows=(d.table.rows||[]).map(r=>(r.c||[]).map(c=>c==null?'':String(c.f??c.v??'')));const labels=(d.table.cols||[]).map(c=>c.label||'');const expected=gid==='0'?'time':'name';if(String(labels[0]||'').trim().toLowerCase()===expected&&String(rows[0]?.[0]||'').trim().toLowerCase()!==expected)rows.unshift(labels);resolve(rows);}catch(e){reject(e);}};
- script.onerror=()=>{cleanup();reject(Error('Sheet unavailable'));};timer=setTimeout(()=>{cleanup();reject(Error('Sheet timeout'));},15000);
- script.src='https://docs.google.com/spreadsheets/d/1OgahAh-gDZJXGLhRsnNsRiiW-aDFRC2OlEy3EbkUtTs/gviz/tq?gid='+encodeURIComponent(gid)+'&range='+encodeURIComponent(range)+'&headers=1&tqx='+encodeURIComponent('out:json;responseHandler:'+cb)+'&_='+Date.now();document.head.append(script);
+ window[cb]=d=>{cleanup();if(d&&Array.isArray(d.rows))resolve(d.rows);else reject(Error('Public table unavailable'));};
+ script.onerror=()=>{cleanup();reject(Error('Public table unavailable'));};
+ timer=setTimeout(()=>{cleanup();reject(Error('Public table timeout'));},25000);
+ script.src='https://script.google.com/macros/s/AKfycbymXiLrjk-9QrT8iY6KkJn-L0xqF54UotePeWdcoV2hHascEc0gfzAwBDQO0TpgkxgO/exec?view=data&gid='+encodeURIComponent(gid)+'&callback='+encodeURIComponent(cb)+'&_='+Date.now();
+ document.head.append(script);
  });}
  function cell(row,value,span=1){const td=document.createElement('td');td.textContent=value;td.colSpan=span;row.append(td);}
  let busy=false, loaded=false;

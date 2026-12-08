@@ -55,17 +55,23 @@ nav a{padding:8px 12px;border-radius:5px;transition:background .15s}nav a[aria-c
 })();
 </script><script>
 (()=>{
- function read(gid,range){return new Promise((resolve,reject)=>{const cb='qfortData_'+Math.random().toString(36).slice(2),script=document.createElement('script');let timer;function cleanup(){clearTimeout(timer);script.remove();delete window[cb];}window[cb]=d=>{cleanup();if(d.status!=='ok'||!d.table){reject(Error('Sheet unavailable'));return;}resolve(d.table.rows.map(r=>r.c.map(c=>c==null?'':String(c.f??c.v??''))));};script.onerror=()=>{cleanup();reject(Error('Sheet unavailable'));};timer=setTimeout(()=>{cleanup();reject(Error('Sheet timeout'));},12000);script.src='https://docs.google.com/spreadsheets/d/1OgahAh-gDZJXGLhRsnNsRiiW-aDFRC2OlEy3EbkUtTs/gviz/tq?gid='+encodeURIComponent(gid)+'&range='+encodeURIComponent(range)+'&headers=0&tqx='+encodeURIComponent('out:json;responseHandler:'+cb)+'&_='+Date.now();document.head.append(script);});}
+ function read(gid,range){return new Promise((resolve,reject)=>{
+ const cb='qfortData_'+Math.random().toString(36).slice(2),script=document.createElement('script');let timer;
+ function cleanup(){clearTimeout(timer);script.remove();delete window[cb];}
+ window[cb]=d=>{cleanup();try{if(d.status==='error'||!d.table)throw Error('Sheet unavailable');const rows=(d.table.rows||[]).map(r=>(r.c||[]).map(c=>c==null?'':String(c.f??c.v??'')));const labels=(d.table.cols||[]).map(c=>c.label||'');const expected=gid==='0'?'time':'name';if(String(labels[0]||'').trim().toLowerCase()===expected&&String(rows[0]?.[0]||'').trim().toLowerCase()!==expected)rows.unshift(labels);resolve(rows);}catch(e){reject(e);}};
+ script.onerror=()=>{cleanup();reject(Error('Sheet unavailable'));};timer=setTimeout(()=>{cleanup();reject(Error('Sheet timeout'));},15000);
+ script.src='https://docs.google.com/spreadsheets/d/1OgahAh-gDZJXGLhRsnNsRiiW-aDFRC2OlEy3EbkUtTs/gviz/tq?gid='+encodeURIComponent(gid)+'&range='+encodeURIComponent(range)+'&headers=1&tqx='+encodeURIComponent('out:json;responseHandler:'+cb)+'&_='+Date.now();document.head.append(script);
+ });}
  function cell(row,value,span=1){const td=document.createElement('td');td.textContent=value;td.colSpan=span;row.append(td);}
  let busy=false, loaded=false;
  async function refresh(){if(busy)return;busy=true;
   await Promise.allSettled([ (async()=>{const status=document.getElementById('schedule-status');try{
-   const rows=await read('0','A1:C1000');if(!rows.length||rows[0][0].trim().toLowerCase()!=='time')throw Error('Unexpected headers');
+   const rows=await read('0','A1:C');if(!rows.length||rows[0][0].trim().toLowerCase()!=='time')throw Error('Unexpected headers');
    const frag=document.createDocumentFragment();for(const [a='',b='',c=''] of rows.slice(1)){if(!a&&!b&&!c)continue;const tr=document.createElement('tr');if(/^session\b/i.test(a)&&!b&&!c){tr.className='session';cell(tr,a,3);}else if(!c&&/break|check.in|registration|opening|closing/i.test(b)){tr.className='break';cell(tr,a);cell(tr,b,2);}else{cell(tr,a);cell(tr,b);cell(tr,c);}frag.append(tr);}
    document.getElementById('schedule').replaceChildren(frag);loaded=true;status.textContent='';
   }catch(e){status.textContent=loaded?'Unable to refresh; showing the last loaded program.':'Live program unavailable; showing the saved schedule.';}})(), (async()=>{const status=document.getElementById('participants-status');try{
-   const rows=await read('615175307','A1:B1000');const frag=document.createDocumentFragment();let n=0;
-   if(rows.some(r=>r.some(Boolean))){const [a,b]=rows[0];if(a.trim().toLowerCase()!=='name'||b.trim().toLowerCase()!=='affiliation')throw Error('Unexpected headers');for(const [name='',affiliation=''] of rows.slice(1)){if(!name.trim())continue;const tr=document.createElement('tr');cell(tr,name);cell(tr,affiliation);frag.append(tr);n++;}}
+   const rows=await read('615175307','A1:B');const frag=document.createDocumentFragment();let n=0;
+   if(rows.some(r=>r.some(Boolean))){const [a='',b='']=rows[0];if(a.trim().toLowerCase()!=='name'||b.trim().toLowerCase()!=='affiliation')throw Error('Unexpected headers');for(const [name='',affiliation=''] of rows.slice(1)){if(!name.trim())continue;const tr=document.createElement('tr');cell(tr,name);cell(tr,affiliation);frag.append(tr);n++;}}
    document.getElementById('participants-list').replaceChildren(frag);status.textContent=n?n+' registered participant'+(n===1?'':'s')+'.':'No participants listed yet.';
   }catch(e){status.textContent='Participant list temporarily unavailable.';}})()]);busy=false;}
  window.refreshWorkshop=refresh;refresh();setInterval(()=>{if(!document.hidden)refresh();},60000);window.addEventListener('hashchange',refresh);window.addEventListener('focus',refresh);

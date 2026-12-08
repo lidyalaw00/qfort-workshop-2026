@@ -91,7 +91,54 @@
     {
       "speaker": "Ranendu Adhikary",
       "title": "Device-Independent Conference Key Agreement with Two Measurement Bases",
-      "abstract": "Device-independent conference key agreement allows several parties to establish a common secret key without relying on a detailed characterization of their quantum devices. We study a tripartite protocol in which every party performs only two binary measurements. The certification combines a Bell test with six zero-probability conditions in the key-generating setting. The target correlation is extremal but non-exposed and therefore cannot be uniquely singled out by any single Bell functional. Nevertheless, the Bell value together with the zero-probability conditions self-tests a Greenberger–Horne–Zeilinger state and the corresponding measurements. At the ideal point, the protocol yields one perfectly secret conference-key bit per key-generation round, while another measurement setting certifies the maximal three bits of global randomness. Beyond the ideal point, we derive a tight analytical lower bound on the conditional von Neumann entropy against a quantum adversary and an exact analytical Bell-value–extractability tradeoff under exact zero constraints."
+      "abstract": "Device-independent conference key agreement allows several parties to establish a common secret key without relying on a detailed characterization of their quantum devices. We study a tripartite protocol in which every party performs only two binary measurements. The certification combines a Bell test with six zero-probability conditions in the key-generating setting. The target correlation is extremal but non-exposed and therefore cannot be uniquely singled out by any single Bell functional. Nevertheless, the Bell value together with the zero-probability conditions self-tests a Greenberger–Horne–Zeilinger state and the corresponding measurements. At the ideal point, the protocol yields one perfectly secret conference-key bit per key-generation round, while another measurement setting certifies the maximal three bits of global randomness. Beyond the ideal point, we derive a tight analytical lower bound on the conditional von Neumann entropy against a quantum adversary and an exact analytical Bell-value–extractability tradeoff under exact zero constraints.",
+      "authors": [
+        {
+          "name": "Ranendu Adhikary",
+          "affiliations": [
+            1
+          ],
+          "presenter": true
+        },
+        {
+          "name": "Kai-Siang Chen",
+          "affiliations": [
+            1
+          ]
+        },
+        {
+          "name": "Subhankar Bera",
+          "affiliations": [
+            1
+          ]
+        },
+        {
+          "name": "Yeong-Cherng Liang",
+          "affiliations": [
+            1
+          ]
+        }
+      ],
+      "affiliations": [
+        {
+          "id": 1,
+          "text": "Department of Physics and Center for Quantum Frontiers of Research & Technology (QFort), National Cheng Kung University, Tainan 701, Taiwan"
+        }
+      ],
+      "emails": [
+        {
+          "name": "Yeong-Cherng Liang",
+          "email": "ycliang@mail.ncku.edu.tw",
+          "marker": "∗"
+        }
+      ],
+      "keywords": [
+        "Device-independent cryptography",
+        "conference key agreement",
+        "Bell nonlocality",
+        "self-testing",
+        "quantum randomness"
+      ]
     },
     {
       "speaker": "Subhankar Bera",

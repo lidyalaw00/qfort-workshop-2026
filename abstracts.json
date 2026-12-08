@@ -169,6 +169,12 @@
           "text": "132",
           "style": "strong"
         }
+      ],
+      "authors": [
+        {
+          "name": "Subhankar Bera",
+          "presenter": true
+        }
       ]
     }
   ]

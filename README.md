@@ -15,3 +15,5 @@ The website includes registration, the scientific program, speakers, talk abstra
 This repository hosts the workshop website. The program and public participant list are connected to Google Sheets, and registration is handled through Google Apps Script. Abstracts are maintained in `abstracts.json`.
 
 © 2026 QFort · National Cheng Kung University
+
+Scientific abstracts remain the intellectual property of their respective authors.

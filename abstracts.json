@@ -176,6 +176,17 @@
           "presenter": true
         }
       ]
+    },
+    {
+      "speaker": "Huan-Yu Ku",
+      "title": "Channel purification via Fredkin gate",
+      "abstract": "Quantum channel purification can be seen as one of the methods to remove errors in quantum information. In this talk, I will present how to remove abstract errors via the Fredkin gate. I will first show that a superposition-based quantum error mitigation protocol based on the Fredkin gate can completely remove errors probabilistically.  I will also discuss the trade-off relation between the purification power and the improvement of the success probability for qubit-unital channel. We also investigate the limitation of the purification power for this protocol.",
+      "authors": [
+        {
+          "name": "Huan-Yu Ku",
+          "presenter": true
+        }
+      ]
     }
   ]
 }

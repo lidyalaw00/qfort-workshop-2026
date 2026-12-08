@@ -36,6 +36,60 @@
         "Bell nonlocality",
         "Maximally entangled state",
         "Fully entangled fraction"
+      ],
+      "emails": [
+        {
+          "name": "Hsin-Yu Hsu",
+          "email": "L28111566@gs.ncku.edu.tw"
+        }
+      ]
+    },
+    {
+      "speaker": "Lidya Law",
+      "title": "Family of Bell inequalities suited for the robust self-testing of n-qubit W states alongside trine measurements",
+      "displayTitle": "Family of Bell inequalities suited for the (robust) self-testing of n-qubit W states alongside trine measurements",
+      "authors": [
+        {
+          "name": "Lidya Law",
+          "affiliations": [
+            1
+          ],
+          "presenter": true
+        },
+        {
+          "name": "Ranendu Adhikary",
+          "affiliations": [
+            1
+          ]
+        },
+        {
+          "name": "Yeong-Cherng Liang",
+          "affiliations": [
+            1
+          ]
+        }
+      ],
+      "affiliations": [
+        {
+          "id": 1,
+          "text": "Department of Physics and Center for Quantum Frontiers of Research & Technology (QFort), National Cheng Kung University, Tainan 701, Taiwan"
+        }
+      ],
+      "emails": [
+        {
+          "name": "Ranendu Adhikary",
+          "email": "ronjumath@gmail.com"
+        },
+        {
+          "name": "Yeong-Cherng Liang",
+          "email": "ycliang@mail.ncku.edu.tw"
+        }
+      ],
+      "abstract": "In device-independent quantum information, self-testing [1] provides the strongest form of certification, allowing quantum states and measurements to be identified solely from observed correlations, without assumptions about the internal workings of the devices. Extending this approach to multipartite systems is particularly challenging because multipartite entanglement exhibits a much richer structure than the bipartite [2]. Among multipartite states, the \\(N\\)-qubit W state, \\(|W_N\\rangle\\), is particularly interesting because its entanglement can survive particle losses [3]. Nevertheless, Bell inequalities capable of self-testing multipartite states for an arbitrary number of parties remain scarce, and no Bell-inequality construction was previously known to self-test the \\(N\\)-qubit W state beyond \\(N\\leq 3\\).\n\nWe introduce a family of Bell inequalities, defined for every \\(N\\geq 3\\), whose maximal quantum violations self-test \\(|W_N\\rangle\\) together with a set of trine measurements for each party. These measurements correspond to three equally spaced observables in the real \\(ZX\\)-plane of the Bloch sphere. Since an exact maximal violation cannot be attained in a realistic experiment, we further investigate the robustness. We derive an explicit robustness bound showing that any observed near-maximal violation certifies a physical realization whose extracted state and measurements are \\(\\mathcal{O}(\\sqrt{\\varepsilon})\\)-close to the ideal realizations. Further experimental imperfections are examined under white-noise and detector-inefficiency models. The white-noise tolerance is evaluated as a function of the number of parties. On the other hand, the detector-loss analysis demonstrates improved robustness over previous constructions with a comparable number of measurement settings. Finally, the proposed inequalities also certifies genuine multipartite entanglement from small Bell violations.\n\nOur results thus provide a scalable family of Bell-inequalities for self-testing \\(N\\)-qubit W state with experimental robustness and certification of genuine multipartite entanglement via an appropriate amount of quantum violation.",
+      "references": [
+        "I. Šupić and J. Bowles, Quantum 4, 337 (2020).",
+        "A. Acín, D. Bruß, M. Lewenstein, and A. Sanpera, Phys. Rev. Lett. 87, 040401 (2001).",
+        "T. J. Barnea et al., Phys. Rev. A 91, 032108 (2015)."
       ]
     }
   ]

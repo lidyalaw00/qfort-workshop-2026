@@ -7,7 +7,6 @@
 ## Workshop website
 
 - [Workshop page on QNFI](https://quantumncku.wixstudio.com/qnfi/blank-3)
-- [GitHub Pages website](https://lidyalaw00.github.io/qfort-workshop-2026/)
 
 The website includes registration, the scientific program, speakers, talk abstracts, registered participants, venue information and contact details.
 

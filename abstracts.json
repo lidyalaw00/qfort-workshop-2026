@@ -1,4 +1,10 @@
 {
   "bookletReady": false,
-  "talks": []
+  "talks": [
+    {
+      "speaker": "Hsin-Yu Hsu",
+      "title": "Tightening the fully entangled fraction threshold for Bell-nonlocality detection",
+      "abstract": "Bell nonlocality demonstrates that the measurement statistics of some quantum entangled states cannot be reproduced by any local hidden-variable model. This is often manifested by the violation of a Bell inequality by the quantum state of interest, which was shown to be possible for all pure entangled states. While entanglement is necessary for a quantum state to exhibit nonlocality, at the single-copy level, it is known to be insufficient. However, the problem of revealing nonlocality in mixed entangled states is extremely challenging. It has been established that if the fully entangled fraction (FEF) of a state ρ satisfies the criterion Ƒ(ρ) > ω_L/ω_Q, where ω_L is the local bound for a Bell inequality with non-negative coefficients, and ω_Q is the corresponding largest Bell value obtained by the maximally entangled states (MES), then ρ must be Bell nonlocal. In this work, we tighten a FEF-based criterion for witnessing the Bell-nonlocality of a quantum state ρ by relating the former to the white-noise robustness, i.e., visibility, of the MES residing in the same Hilbert-space dimension. In turn, by improving the FEF threshold in some dimensions, we also improve the visibility bound for MES in some dimensions."
+    }
+  ]
 }

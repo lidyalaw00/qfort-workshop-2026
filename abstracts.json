@@ -4,7 +4,34 @@
     {
       "speaker": "Hsin-Yu Hsu",
       "title": "Tightening the fully entangled fraction threshold for Bell-nonlocality detection",
-      "abstract": "Bell nonlocality demonstrates that the measurement statistics of some quantum entangled states cannot be reproduced by any local hidden-variable model. This is often manifested by the violation of a Bell inequality by the quantum state of interest, which was shown to be possible for all pure entangled states. While entanglement is necessary for a quantum state to exhibit nonlocality, at the single-copy level, it is known to be insufficient. However, the problem of revealing nonlocality in mixed entangled states is extremely challenging. It has been established that if the fully entangled fraction (FEF) of a state \\(\\rho\\) satisfies the criterion \\(\\mathcal{F}(\\rho) > \\omega_L/\\omega_Q\\), where \\(\\omega_L\\) is the local bound for a Bell inequality with non-negative coefficients, and \\(\\omega_Q\\) is the corresponding largest Bell value obtained by the maximally entangled states (MES), then \\(\\rho\\) must be Bell nonlocal. In this work, we tighten a FEF-based criterion for witnessing the Bell-nonlocality of a quantum state \\(\\rho\\) by relating the former to the white-noise robustness, i.e., visibility, of the MES residing in the same Hilbert-space dimension. In turn, by improving the FEF threshold in some dimensions, we also improve the visibility bound for MES in some dimensions."
+      "abstract": "Bell nonlocality demonstrates that the measurement statistics of some quantum entangled states cannot be reproduced by any local hidden-variable model. This is often manifested by the violation of a Bell inequality by the quantum state of interest, which was shown to be possible for all pure entangled states. While entanglement is necessary for a quantum state to exhibit nonlocality, at the single-copy level, it is known to be insufficient. However, the problem of revealing nonlocality in mixed entangled states is extremely challenging. It has been established that if the fully entangled fraction (FEF) of a state \\(\\rho\\) satisfies the criterion \\(\\mathcal{F}(\\rho) > \\omega_L/\\omega_Q\\), where \\(\\omega_L\\) is the local bound for a Bell inequality with non-negative coefficients, and \\(\\omega_Q\\) is the corresponding largest Bell value obtained by the maximally entangled states (MES), then \\(\\rho\\) must be Bell nonlocal. In this work, we tighten a FEF-based criterion for witnessing the Bell-nonlocality of a quantum state \\(\\rho\\) by relating the former to the white-noise robustness, i.e., visibility, of the MES residing in the same Hilbert-space dimension. In turn, by improving the FEF threshold in some dimensions, we also improve the visibility bound for MES in some dimensions.",
+      "authors": [
+        {
+          "name": "Hsin-Yu Hsu",
+          "affiliations": [
+            1
+          ],
+          "presenter": true
+        },
+        {
+          "name": "Kai-Siang Chen",
+          "affiliations": [
+            1
+          ]
+        },
+        {
+          "name": "Yeong-Cherng Liang",
+          "affiliations": [
+            1
+          ]
+        }
+      ],
+      "affiliations": [
+        {
+          "id": 1,
+          "text": "Department of Physics and Center for Quantum Frontiers of Research & Technology (QFort), National Cheng Kung University, Tainan City, Taiwan"
+        }
+      ]
     }
   ]
 }

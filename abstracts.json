@@ -87,6 +87,11 @@
         "A. Acín, D. Bruß, M. Lewenstein, and A. Sanpera, Phys. Rev. Lett. 87, 040401 (2001).",
         "T. J. Barnea et al., Phys. Rev. A 91, 032108 (2015)."
       ]
+    },
+    {
+      "speaker": "Ranendu Adhikary",
+      "title": "Device-Independent Conference Key Agreement with Two Measurement Bases",
+      "abstract": "Device-independent conference key agreement allows several parties to establish a common secret key without relying on a detailed characterization of their quantum devices. We study a tripartite protocol in which every party performs only two binary measurements. The certification combines a Bell test with six zero-probability conditions in the key-generating setting. The target correlation is extremal but non-exposed and therefore cannot be uniquely singled out by any single Bell functional. Nevertheless, the Bell value together with the zero-probability conditions self-tests a Greenberger–Horne–Zeilinger state and the corresponding measurements. At the ideal point, the protocol yields one perfectly secret conference-key bit per key-generation round, while another measurement setting certifies the maximal three bits of global randomness. Beyond the ideal point, we derive a tight analytical lower bound on the conditional von Neumann entropy against a quantum adversary and an exact analytical Bell-value–extractability tradeoff under exact zero constraints."
     }
   ]
 }

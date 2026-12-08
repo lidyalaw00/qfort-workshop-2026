@@ -47,7 +47,9 @@ nav a{padding:8px 12px;border-radius:5px;transition:background .15s}nav a[aria-c
    e.preventDefault();
    if(location.hash!==a.hash)history.pushState(null,'',a.hash);
    show();
-   if(document.querySelector('nav').getBoundingClientRect().bottom<0)document.querySelector('nav').scrollIntoView({block:'start'});
+   if(a.closest('header') && a.hash==='#registration'){
+     requestAnimationFrame(()=>document.getElementById('registration').scrollIntoView({block:'start',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}));
+   }else if(document.querySelector('nav').getBoundingClientRect().bottom<0)document.querySelector('nav').scrollIntoView({block:'start'});
  });
  window.addEventListener('popstate',show);
  window.addEventListener('hashchange',show);

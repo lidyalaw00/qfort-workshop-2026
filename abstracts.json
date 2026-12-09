@@ -39,56 +39,6 @@
       ]
     },
     {
-      "speaker": "Lidya Law",
-      "title": "Family of Bell inequalities suited for the robust self-testing of n-qubit W states alongside trine measurements",
-      "displayTitle": "Family of Bell inequalities suited for the robust self-testing of n-qubit W states alongside trine measurements",
-      "authors": [
-        {
-          "name": "Lidya Law",
-          "affiliations": [
-            1
-          ],
-          "presenter": true
-        },
-        {
-          "name": "Ranendu Adhikary",
-          "affiliations": [
-            1
-          ]
-        },
-        {
-          "name": "Yeong-Cherng Liang",
-          "affiliations": [
-            1
-          ]
-        }
-      ],
-      "affiliations": [
-        {
-          "id": 1,
-          "text": "Department of Physics and Center for Quantum Frontiers of Research & Technology (QFort), National Cheng Kung University, Tainan 701, Taiwan"
-        }
-      ],
-      "emails": [
-        {
-          "name": "Ranendu Adhikary",
-          "email": "ronjumath@gmail.com",
-          "marker": "∗"
-        },
-        {
-          "name": "Yeong-Cherng Liang",
-          "email": "ycliang@mail.ncku.edu.tw",
-          "marker": "†"
-        }
-      ],
-      "abstract": "Self-testing enables device-independent certification of quantum states and measurements solely from observed correlations [1]. Extending self-testing to multipartite systems is particularly challenging due to their richer entanglement structure [2]. Among multipartite states, the \\(N\\)-qubit W state is particularly interesting because its entanglement can survive particle losses [3]. However, no Bell-inequality construction was previously known to self-test W states of more than three qubits. We introduce a family of Bell inequalities for every \\(N\\geq 3\\), whose maximal quantum violations self-test the \\(N\\)-qubit W state alongside trine measurements—three equally spaced observables in the real \\(ZX\\)-plane of the Bloch sphere—for each party. We further show that the self-testing scheme is robust against deviations from the maximal Bell violation. We also investigate experimental robustness under white-noise and detector-inefficiency models. Finally, our inequalities also certify genuine multipartite entanglement from small Bell violations.",
-      "references": [
-        "I. Šupić and J. Bowles, Quantum 4, 337 (2020).",
-        "A. Acín, D. Bruß, M. Lewenstein, and A. Sanpera, Phys. Rev. Lett. 87, 040401 (2001).",
-        "T. J. Barnea et al., Phys. Rev. A 91, 032108 (2015)."
-      ]
-    },
-    {
       "speaker": "Ranendu Adhikary",
       "title": "Device-Independent Conference Key Agreement with Two Measurement Bases",
       "abstract": "Device-independent conference key agreement allows several parties to establish a common secret key without relying on a detailed characterization of their quantum devices. We study a tripartite protocol in which every party performs only two binary measurements. The certification combines a Bell test with six zero-probability conditions in the key-generating setting. The target correlation is extremal but non-exposed and therefore cannot be uniquely singled out by any single Bell functional. Nevertheless, the Bell value together with the zero-probability conditions self-tests a Greenberger–Horne–Zeilinger state and the corresponding measurements. At the ideal point, the protocol yields one perfectly secret conference-key bit per key-generation round, while another measurement setting certifies the maximal three bits of global randomness. Beyond the ideal point, we derive a tight analytical lower bound on the conditional von Neumann entropy against a quantum adversary and an exact analytical Bell-value–extractability tradeoff under exact zero constraints.",

@@ -198,6 +198,17 @@
           "presenter": true
         }
       ]
+    },
+    {
+      "speaker": "Gelo Noel Tabia",
+      "title": "Understanding NPT bound entanglement: from one copy to arbitrarily many copies",
+      "abstract": "The existence of bound entangled states with negative partial transpose (NPT) has been a long-standing open problem in quantum information theory since 1998. The difficulty in solving this problem comes largely from having to deal with arbitrarily many copies of a quantum state and all possible local operations on these copies.\n\nIn this talk, I will try to explain some of the main ideas behind the recent proof by Islam Faisal (arXiv:2611.34921). What I find particularly interesting about his proof is that, instead of directly showing that no entangled pair of qubits can be extracted, he shows that one can never get arbitrarily close to a Bell state. This seemingly weaker statement turns out to be sufficient for proving undistillability if it holds for every number of copies. The clever part of the proof is finding a way to establish such a bound using only mathematical conditions involving a single copy of the state.\n\nI will discuss how this works by looking at the interplay between quantum coherence and measurement correlations, and how the method allows us to construct examples of NPT bound entanglement in every local dimension starting from three. I will also explain why the same method shows that these states have zero distillable secret key, and discuss some interesting questions that remain open.",
+      "authors": [
+        {
+          "name": "Gelo Noel Tabia",
+          "presenter": true
+        }
+      ]
     }
   ]
 }

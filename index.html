@@ -51,17 +51,20 @@ nav a{padding:8px 12px;border-radius:5px;transition:background .15s}nav a[aria-c
 </script>
 <nav aria-label="Workshop navigation"><div class="wrap"><a href="#registration">Registration</a><a href="#program">Program</a><a href="#speakers">Speakers</a><a href="#participants">Registered Participants</a><a href="#venue">Venue &amp; travel</a><a href="#contact">Contact</a></div></nav>
 <main class="wrap">
-<section id="registration"><p class="registration-deadline registration-deadline-section"><strong>Registration deadline:</strong> 17 December 2026, 23:59 (Taiwan time, UTC+8).</p><p id="registration-closed" role="status" hidden>Registration is closed.</p><iframe title="Workshop registration" data-src="https://script.google.com/macros/s/AKfycbymXiLrjk-9QrT8iY6KkJn-L0xqF54UotePeWdcoV2hHascEc0gfzAwBDQO0TpgkxgO/exec?view=registration" style="width:100%;height:850px;border:0" loading="lazy"></iframe></section>
+<section id="registration"><p class="registration-deadline registration-deadline-section"><strong>Registration deadline:</strong> 17 December 2026, 23:59 (Taiwan time, UTC+8).</p><p id="registration-closed" role="status" hidden>Registration is closed.</p><p id="registration-loading" role="status" aria-live="polite" class="muted">Loading registration form…</p><iframe title="Workshop registration" data-src="https://script.google.com/macros/s/AKfycbymXiLrjk-9QrT8iY6KkJn-L0xqF54UotePeWdcoV2hHascEc0gfzAwBDQO0TpgkxgO/exec?view=registration" style="width:100%;height:850px;border:0" loading="lazy"></iframe></section>
 <script>
 (() => {
    const deadline = Date.parse('2026-12-18T00:00:00+08:00');
    const form = document.querySelector('#registration iframe');
    const closed = document.getElementById('registration-closed');
+   const loading = document.getElementById('registration-loading');
+   form.addEventListener('load', () => { if (form.hasAttribute('src')) loading.hidden = true; });
    function updateRegistration() {
      if (Date.now() < deadline) return;
      form.removeAttribute('data-src');
      form.removeAttribute('src');
      form.hidden = true;
+     loading.hidden = true;
      closed.hidden = false;
      document.getElementById("registration-cta-label").textContent = "Registration Closed";
    }

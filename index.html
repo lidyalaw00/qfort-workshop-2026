@@ -45,18 +45,14 @@ nav a{padding:8px 12px;border-radius:5px;transition:background .15s}nav a[aria-c
   display: flex;
   flex-direction: column;
   align-items: center;
-  height: 100%;
   gap: 8px;
-  padding: 12px 14px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: white;
+  padding: 4px 10px;
   color: var(--ink);
   font-size: 13px;
   line-height: 1.35;
   text-decoration: none;
 }
-.footer-affiliations a:hover { border-color: var(--accent); text-decoration: underline; }
+.footer-affiliations a:hover { text-decoration: underline; }
 .footer-affiliations a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .footer-logo {
   display: grid;
@@ -65,6 +61,7 @@ nav a{padding:8px 12px;border-radius:5px;transition:background .15s}nav a[aria-c
   height: 58px;
 }
 .footer-logo img { display: block; width: auto; height: auto; max-width: 100%; max-height: 58px; }
+.footer-logo--physics { mix-blend-mode: multiply; }
 .footer-wordmark { font-size: 29px; font-weight: 750; letter-spacing: .07em; }
 @media print { .footer-affiliations { display: none; } }
 </style>
@@ -148,7 +145,7 @@ nav a{padding:8px 12px;border-radius:5px;transition:background .15s}nav a[aria-c
       </li>
       <li>
         <a href="https://www.phys.ncku.edu.tw/en/" target="_blank" rel="noopener">
-          <span class="footer-logo"><img src="./assets/ncku-physics-logo.webp" alt="" width="339" height="200" loading="lazy"></span>
+          <span class="footer-logo footer-logo--physics"><img src="./assets/ncku-physics-logo.webp" alt="" width="339" height="200" loading="lazy"></span>
           <span>Department of Physics, NCKU</span>
         </a>
       </li>

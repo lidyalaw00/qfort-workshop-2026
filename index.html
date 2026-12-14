@@ -29,7 +29,46 @@ nav a{padding:8px 12px;border-radius:5px;transition:background .15s}nav a[aria-c
 @media (max-width: 360px) {
   .header-intro .facts { column-gap: 12px; }
 }
-</style><style>.registration-deadline{display:inline-block;margin-left:16px;color:#a01616;font-size:.95rem;font-weight:700}.registration-deadline-section{display:block;margin:0 0 14px}@media(max-width:600px){.registration-deadline{display:block;margin:10px 0 0}.registration-deadline-section{margin:0 0 14px}}.registration-cta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}.deadline-in-button{color:#a01616;font-size:.95rem;font-weight:700}.registration-deadline-section,#registration-closed{color:#a01616;font-weight:700}</style></head><body>
+</style><style>.registration-deadline{display:inline-block;margin-left:16px;color:#a01616;font-size:.95rem;font-weight:700}.registration-deadline-section{display:block;margin:0 0 14px}@media(max-width:600px){.registration-deadline{display:block;margin:10px 0 0}.registration-deadline-section{margin:0 0 14px}}.registration-cta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}.deadline-in-button{color:#a01616;font-size:.95rem;font-weight:700}.registration-deadline-section,#registration-closed{color:#a01616;font-weight:700}</style>
+<style>
+.footer-affiliations {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin: 0 auto 22px;
+  padding: 0;
+  list-style: none;
+}
+.footer-affiliations li { flex: 0 1 230px; }
+.footer-affiliations a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  gap: 8px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: white;
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1.35;
+  text-decoration: none;
+}
+.footer-affiliations a:hover { border-color: var(--accent); text-decoration: underline; }
+.footer-affiliations a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.footer-logo {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 58px;
+}
+.footer-logo img { display: block; width: auto; height: auto; max-width: 100%; max-height: 58px; }
+.footer-wordmark { font-size: 29px; font-weight: 750; letter-spacing: .07em; }
+@media print { .footer-affiliations { display: none; } }
+</style>
+</head><body>
 <header><div class="wrap"><div class="eyebrow">QFort · 22 December 2026</div><h1><span>One-day Workshop on Quantum Information &amp; Foundations</span></h1><div class="header-intro"><p style="text-align:justify">The QFort One-day Workshop on Quantum Information &amp; Foundations brings together researchers and students to share recent developments in quantum information science and the foundations of quantum theory. The workshop provides an opportunity to exchange ideas, discuss ongoing research, and foster new collaborations. Researchers and students interested in these topics are welcome to attend.</p><div class="facts"><div class="fact"><div class="label">Date</div>Tuesday, 22 December 2026</div><div class="fact"><div class="label">Time</div>08:30–17:00</div><div class="fact venue-fact"><div class="label">Venue</div><div class="venue-address"><span>QFort Meeting Room (2F), Science Teaching Building, Department of Physics, NCKU</span> <span lang="zh-Hant">成大物理系新館（理學教學新大樓）2樓，前沿量子中心演講廳</span></div></div></div></div><div class="registration-cta"><a class="button" id="registration-cta" href="#registration"><span id="registration-cta-label">Register Now</span></a><span class="deadline-in-button">Registration deadline: 17 December, 23:59 (Taiwan time)</span></div></div></header>
 <script>
 (() => {
@@ -92,7 +131,32 @@ nav a{padding:8px 12px;border-radius:5px;transition:background .15s}nav a[aria-c
 <tr class=""><td>15:45–16:20</td><td>Shashaank Khanna</td><td></td></tr>
 <tr class=""><td>16:25–17:00</td><td>Hsin-Yu Hsu</td><td>Tightening the fully entangled fraction threshold for Bell-nonlocality detection</td></tr>
 <tr class="break"><td>17:00–17:05</td><td colspan="2">Closing remarks</td></tr>
-</tbody></table></div><p id="schedule-status" class="note" role="status">Loading current program…</p><p class="note">Talk titles will be added when available. The program is subject to change.</p></section><section id="speakers"><h2>Speakers</h2><div class="speakers"><div class="speaker"><h3>Shin-Liang Chen</h3><div class="label">Associate Professor</div><p class="muted">Department of Physics, National Chung Hsing University, Taiwan</p></div><div class="speaker"><h3>Huan-Yu Ku</h3><div class="label">Associate Professor</div><p class="muted">Department of Physics, National Taiwan Normal University, Taiwan</p></div><div class="speaker"><h3>Chung-Yun Hsieh</h3><div class="label">Senior Research Associate</div><p class="muted">School of Physics, University of Bristol, UK</p></div><div class="speaker"><h3>Gelo Noel Tabia</h3><div class="label">Senior Research Scientist</div><p class="muted">Quantum Computing Research Center, Hon Hai Research Institute, Taiwan</p></div><div class="speaker"><h3>Shashaank Khanna</h3><div class="label">Postdoctoral Researcher</div><p class="muted">LIS, CNRS, Aix-Marseille University, France</p></div><div class="speaker"><h3>Ranendu Adhikary</h3><div class="label">Postdoctoral Researcher</div><p class="muted">Department of Physics, National Cheng Kung University, QFort, Taiwan</p></div><div class="speaker"><h3>Subhankar Bera</h3><div class="label">Postdoctoral Researcher</div><p class="muted">Department of Physics, National Cheng Kung University, QFort, Taiwan</p></div><div class="speaker"><h3>Hsin-Yu Hsu</h3><div class="label">PhD Student</div><p class="muted">Department of Physics, National Cheng Kung University, QFort, Taiwan</p></div></div></section><section id="participants"><h2>Registered Participants</h2><div class="tablewrap"><table aria-label="Registered participants"><thead><tr><th>Name</th><th>Affiliation</th></tr></thead><tbody id="participants-list"></tbody></table></div><p id="participants-status" class="note" role="status">Loading participants…</p></section><section id="venue"><h2>Venue &amp; travel</h2><p><strong>QFort Meeting Room (2F)</strong><br>Science Teaching Building (Department of Physics, New Building), Cheng-Kung Campus<br>National Cheng Kung University<br>No. 1, University Road, Tainan 701, Taiwan</p><p lang="zh-Hant"><strong>國立成功大學成功校區・物理學系新館（理學教學新大樓）2樓，前沿量子中心演講廳</strong></p><div class="venue-map" id="venue-map" aria-label="Interactive map of the NCKU Department of Physics New Building" style="height:360px"></div><p class="note">The map marks the Department of Physics New Building. The workshop is on the second floor. Copy the Google Maps place link below and paste it into a new browser tab to view the building and its photos.</p><button type="button" class="button" id="copy-map-link">Copy Google Maps link</button><p class="note" id="map-link-status" role="status">Paste the copied link into a new browser tab to open Google Maps.</p><input id="map-link-fallback" aria-label="Google Maps link" readonly hidden style="width:100%;box-sizing:border-box" value="https://www.google.com/maps/place/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8%E7%89%A9%E7%90%86%E5%AD%B8%E7%B3%BB%E6%96%B0%E9%A4%A8/@23.0000397,120.2188336,19z/data=!4m12!1m5!3m4!2zMjLCsDU5JzU5LjQiTiAxMjDCsDEzJzA4LjIiRQ!8m2!3d22.9998333!4d120.2189444!3m5!1s0x346e769329b8719b:0x23fcbed91b6352bc!8m2!3d22.9998231!4d120.2189302!16s%2Fg%2F11cs4y7vyn?entry=ttu&amp;g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D"></section><section id="contact"><h2>Contact</h2><p>For inquiries regarding the workshop, please contact either of the following.</p><div class="speakers"><div class="speaker"><div class="label">Workshop organizer</div><h3>Prof. Yeong-Cherng Liang</h3><p>Professor, Department of Physics<br>Director, Center for Quantum Frontiers of Research &amp; Technology (QFort)<br>National Cheng Kung University</p><p><strong>Email:</strong> <a href="mailto:ycliang@mail.ncku.edu.tw">ycliang@mail.ncku.edu.tw</a><br><strong>Tel:</strong> <a href="tel:+88662757575">+886-6-2757575</a> ext. 65239</p></div><div class="speaker"><div class="label">Administrative and registration inquiries</div><h3>Ms. Yi-Wen Fu</h3><p>Center for Quantum Frontiers of Research &amp; Technology (QFort)<br>National Cheng Kung University</p><p><strong>Email:</strong> <a href="mailto:etoile@phys.ncku.edu.tw">etoile@phys.ncku.edu.tw</a><br><strong>Tel:</strong> <a href="tel:+88662757575">+886-6-2757575</a> ext. 65081</p></div></div></section></main><div id="abstract-shade" hidden style="position:fixed;inset:0;background:#142e2a88;z-index:9998"></div><dialog id="abstract-dialog" class="abstract-dialog" aria-labelledby="abstract-title"><button type="button" class="abstract-close" aria-label="Close abstract">×</button><h2 id="abstract-title"></h2><p id="abstract-speaker"></p><div id="abstract-affiliations" class="muted" style="font-size:14px;margin-bottom:18px"></div><h3>Abstract</h3><div id="abstract-text"></div><p id="abstract-keywords" hidden><strong>Keywords:</strong> <span></span></p><div id="abstract-references" hidden><h3>References</h3><ol></ol></div><div id="abstract-emails" class="muted" style="font-size:14px;margin-bottom:18px" hidden></div></dialog><footer><div class="wrap">&copy; 2026 QFort · National Cheng Kung University<br><span style="font-size:12px">One-day Workshop on Quantum Information &amp; Foundations</span></div></footer><script>
+</tbody></table></div><p id="schedule-status" class="note" role="status">Loading current program…</p><p class="note">Talk titles will be added when available. The program is subject to change.</p></section><section id="speakers"><h2>Speakers</h2><div class="speakers"><div class="speaker"><h3>Shin-Liang Chen</h3><div class="label">Associate Professor</div><p class="muted">Department of Physics, National Chung Hsing University, Taiwan</p></div><div class="speaker"><h3>Huan-Yu Ku</h3><div class="label">Associate Professor</div><p class="muted">Department of Physics, National Taiwan Normal University, Taiwan</p></div><div class="speaker"><h3>Chung-Yun Hsieh</h3><div class="label">Senior Research Associate</div><p class="muted">School of Physics, University of Bristol, UK</p></div><div class="speaker"><h3>Gelo Noel Tabia</h3><div class="label">Senior Research Scientist</div><p class="muted">Quantum Computing Research Center, Hon Hai Research Institute, Taiwan</p></div><div class="speaker"><h3>Shashaank Khanna</h3><div class="label">Postdoctoral Researcher</div><p class="muted">LIS, CNRS, Aix-Marseille University, France</p></div><div class="speaker"><h3>Ranendu Adhikary</h3><div class="label">Postdoctoral Researcher</div><p class="muted">Department of Physics, National Cheng Kung University, QFort, Taiwan</p></div><div class="speaker"><h3>Subhankar Bera</h3><div class="label">Postdoctoral Researcher</div><p class="muted">Department of Physics, National Cheng Kung University, QFort, Taiwan</p></div><div class="speaker"><h3>Hsin-Yu Hsu</h3><div class="label">PhD Student</div><p class="muted">Department of Physics, National Cheng Kung University, QFort, Taiwan</p></div></div></section><section id="participants"><h2>Registered Participants</h2><div class="tablewrap"><table aria-label="Registered participants"><thead><tr><th>Name</th><th>Affiliation</th></tr></thead><tbody id="participants-list"></tbody></table></div><p id="participants-status" class="note" role="status">Loading participants…</p></section><section id="venue"><h2>Venue &amp; travel</h2><p><strong>QFort Meeting Room (2F)</strong><br>Science Teaching Building (Department of Physics, New Building), Cheng-Kung Campus<br>National Cheng Kung University<br>No. 1, University Road, Tainan 701, Taiwan</p><p lang="zh-Hant"><strong>國立成功大學成功校區・物理學系新館（理學教學新大樓）2樓，前沿量子中心演講廳</strong></p><div class="venue-map" id="venue-map" aria-label="Interactive map of the NCKU Department of Physics New Building" style="height:360px"></div><p class="note">The map marks the Department of Physics New Building. The workshop is on the second floor. Copy the Google Maps place link below and paste it into a new browser tab to view the building and its photos.</p><button type="button" class="button" id="copy-map-link">Copy Google Maps link</button><p class="note" id="map-link-status" role="status">Paste the copied link into a new browser tab to open Google Maps.</p><input id="map-link-fallback" aria-label="Google Maps link" readonly hidden style="width:100%;box-sizing:border-box" value="https://www.google.com/maps/place/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8%E7%89%A9%E7%90%86%E5%AD%B8%E7%B3%BB%E6%96%B0%E9%A4%A8/@23.0000397,120.2188336,19z/data=!4m12!1m5!3m4!2zMjLCsDU5JzU5LjQiTiAxMjDCsDEzJzA4LjIiRQ!8m2!3d22.9998333!4d120.2189444!3m5!1s0x346e769329b8719b:0x23fcbed91b6352bc!8m2!3d22.9998231!4d120.2189302!16s%2Fg%2F11cs4y7vyn?entry=ttu&amp;g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D"></section><section id="contact"><h2>Contact</h2><p>For inquiries regarding the workshop, please contact either of the following.</p><div class="speakers"><div class="speaker"><div class="label">Workshop organizer</div><h3>Prof. Yeong-Cherng Liang</h3><p>Professor, Department of Physics<br>Director, Center for Quantum Frontiers of Research &amp; Technology (QFort)<br>National Cheng Kung University</p><p><strong>Email:</strong> <a href="mailto:ycliang@mail.ncku.edu.tw">ycliang@mail.ncku.edu.tw</a><br><strong>Tel:</strong> <a href="tel:+88662757575">+886-6-2757575</a> ext. 65239</p></div><div class="speaker"><div class="label">Administrative and registration inquiries</div><h3>Ms. Yi-Wen Fu</h3><p>Center for Quantum Frontiers of Research &amp; Technology (QFort)<br>National Cheng Kung University</p><p><strong>Email:</strong> <a href="mailto:etoile@phys.ncku.edu.tw">etoile@phys.ncku.edu.tw</a><br><strong>Tel:</strong> <a href="tel:+88662757575">+886-6-2757575</a> ext. 65081</p></div></div></section></main><div id="abstract-shade" hidden style="position:fixed;inset:0;background:#142e2a88;z-index:9998"></div><dialog id="abstract-dialog" class="abstract-dialog" aria-labelledby="abstract-title"><button type="button" class="abstract-close" aria-label="Close abstract">×</button><h2 id="abstract-title"></h2><p id="abstract-speaker"></p><div id="abstract-affiliations" class="muted" style="font-size:14px;margin-bottom:18px"></div><h3>Abstract</h3><div id="abstract-text"></div><p id="abstract-keywords" hidden><strong>Keywords:</strong> <span></span></p><div id="abstract-references" hidden><h3>References</h3><ol></ol></div><div id="abstract-emails" class="muted" style="font-size:14px;margin-bottom:18px" hidden></div></dialog><footer>
+  <div class="wrap">
+    <ul class="footer-affiliations" aria-label="Workshop affiliations">
+      <li>
+        <a href="https://quantumncku.wixstudio.com/qnfi" target="_blank" rel="noopener">
+          <span class="footer-logo footer-wordmark">QNFI</span>
+          <span>Quantum Nonlocality, Foundations &amp; Information</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://qfort.ncku.edu.tw/en" target="_blank" rel="noopener">
+          <span class="footer-logo"><img src="./assets/qfort-logo.png" alt="QFort" width="420" height="148" loading="lazy"></span>
+          <span>Center for Quantum Frontiers of Research &amp; Technology</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.phys.ncku.edu.tw/en/" target="_blank" rel="noopener">
+          <span class="footer-logo"><img src="./assets/ncku-physics-logo.webp" alt="" width="339" height="200" loading="lazy"></span>
+          <span>Department of Physics, NCKU</span>
+        </a>
+      </li>
+    </ul>
+    &copy; 2026 QFort · National Cheng Kung University<br>
+    <span style="font-size:12px">One-day Workshop on Quantum Information &amp; Foundations</span>
+  </div>
+</footer><script>
 (()=>{
  const sections=[...document.querySelectorAll('main > section')];
  const links=[...document.querySelectorAll('nav a')];
